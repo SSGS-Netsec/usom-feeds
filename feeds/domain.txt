@@ -6416,6 +6416,7 @@ acik-web-gir.casa
 acik.my-homeip.net
 acik1.my-homeip.net
 acik2.my-homeip.com
+acikaktifekran.abrdns.com
 acikdeniz-denizbankasi.com.ph
 acikdeniz-online.click
 acikdeniz-online.ru.com
@@ -8328,7 +8329,6 @@ aldincaymakine.lat
 aldincaypaketleri.net
 aldincaypaketli6.net
 aldinda1o1.net
-aldinea1o1.net
 aldinekstra.dpdns.org
 aldinekstraaldin.shop
 aldineylul.net.tr
@@ -8499,7 +8499,6 @@ algor-form.site
 algoturdnbeni.cfd
 algoturkampnya.online
 algsjsaj-aldiansab-aksna.cyou
-algsjsaj-aldiansab-aksna.icu
 alguvendekal.click
 alguvendekal.xyz
 alhadisaglikliyasa.click
@@ -9062,7 +9061,6 @@ amg-car-ger.info
 amgen.teams-cloud.live
 amidolstarny.cfd
 aminecicekcilik.com
-amipya.xyz
 amirikar.com
 amirkusbiyov.sbs
 amiron.shop
@@ -10101,7 +10099,6 @@ aracogren.pages.dev
 aracogskontrol.cfd
 aracogsyukleme.cfd
 aracrandevuhizmeti.com
-aracrandevuhmztmermh.web.app
 aracrandevuhzmtciniz.web.app
 aracrandevuolusturun.govt.hu
 aracrandevutrk.com
@@ -12441,7 +12438,6 @@ barankiny-serial.online
 barankinyserialxud.online
 barankli.sbs
 barbeque-pancake.vip
-barbequebros.com
 barbermoo.coupons
 barbermoo.fun
 barbermoo.shop
@@ -18787,7 +18783,6 @@ c2uge9o8jb9b8dk1ty84q56.org
 c3231c3213.duckdns.org
 c34718cbb4c6.ngrok-free.app
 c3c34hn231z.duckdns.org
-c3p0solutions.com
 c4433.site
 c4c30b7c0b422aa6b608db7aa32826b5.m.pipedream.net
 c4commintyfree.a0001.net
@@ -18845,7 +18840,6 @@ cache-cleaner-check-926.azurewebsites.net
 cache-cleaner-check.azurewebsites.net
 cache-managment.northeurope.cloudapp.azure.com
 cachingdrive.com
-caciksomns.za.com
 cacti.evsahibibasvuru.com
 cactiq.com
 cactusentry.com
@@ -21198,7 +21192,6 @@ cicekpariltisi.com
 cicekrebalitee.sbs
 cicekruyam.shop
 ciceksaati.site
-ciceksaatim.net
 ciceksaatim.shop
 ciceksaatim.site
 ciceksaatim.store
@@ -27221,7 +27214,6 @@ doldudoluindirimlerburada.sbs
 doldumdoldumindrimleri.cfd
 doldumdoldumindrimleri.sbs
 dolgu.info
-dollgoodies.com
 dolls-pet-bon-shirts.trycloudflare.com
 dollyviewnus.live
 dolmadakibizimki.cfd
@@ -27633,7 +27625,6 @@ drivedefend.com
 drivegoogel.cam
 drivehost.live
 drivehub.live
-drivemountain.com
 drivemyfile.com
 drivenarrow.com
 drivenc.pub
@@ -28999,7 +28990,6 @@ efsanegunlerbasladi.com
 efsanegunlerbasliyor.com
 efsanegunlergeldi.com
 efsanehabergeldi.com
-efsanehazirandakifirsatlariyakala.com
 efsanehazirangunleri.com.tr
 efsanehaziranlndrmi.com
 efsanekasaburadaala.com
@@ -30408,7 +30398,6 @@ enx-yniccfffffssixi-frstlarbrdxa.xyz
 enx-ynidixi-frstlarbrdxa.xyz
 enxisiyndmrlsmxlrmdmfrm.click
 enxisndlrmldmrmbnlrms.space
-enxixndrmxlrxmbxunlrxmxbn.sa.com
 enyakinmagaza.sbs
 enyeni-teklifer-brudas-aldn-aldn.store
 enyenlindlrimleriniz.com
@@ -30444,7 +30433,6 @@ epatsturkpatent.com
 epbasvruform.mooo.com
 epghkac.perf.coinbase-com.info
 epgoldsecurity.com
-epgov-post.shop
 ephotohut.net
 epigeneticflow.com
 epilakso.click
@@ -31819,6 +31807,7 @@ facebook-login-facebook-web-secure-checkfast.ph
 facebook-login-facebook-web-secure-fast.ph
 facebook-login-facebook-web-urgent.ph
 facebook-login-facebook-web-verify-now.ph
+facebook-login-facebook-web-verify-secure.ph
 facebook-login-facebook-web-win-secure-now.ph
 facebook-login-facebook-web-win-urgent.ph
 facebook-login-facebook-web-win.ph
@@ -31826,6 +31815,7 @@ facebook-login-facebook-win-extrabigcheck.ph
 facebook-login-facebook-win-extrabigfast.ph
 facebook-login-facebook-win-extrabigwinfast.ph
 facebook-login-facebook-win-extrarewardfastbig.ph
+facebook-login-facebook-win-extrarewardfastsecure.ph
 facebook-login-facebook-win-reward-fast.ph
 facebook-login-facebook-win-webnew.ph
 facebook-login-facebook-win-websignup.ph
@@ -31853,6 +31843,7 @@ facebook-login-in-tokyo.com.ph
 facebook-login-in-tokyo.net.ph
 facebook-login-in-ve.com.ph
 facebook-login-indonesa-intl.com.ph
+facebook-login-info.ph
 facebook-login-instant-bd.com.ph
 facebook-login-instant-de.com.ph
 facebook-login-instant-de.net.ph
@@ -31869,6 +31860,7 @@ facebook-login-jakarta-kr.net.ph
 facebook-login-jakarta-sa.net.ph
 facebook-login-largo.com.ph
 facebook-login-lisbon.com.ph
+facebook-login-locked-verification-login.ph
 facebook-login-login-extra.ph
 facebook-login-login-nz-asia.com.ph
 facebook-login-login.blogspot.com
@@ -31882,14 +31874,20 @@ facebook-login-page-kappa.vercel.app
 facebook-login-page-password-change-now.ph
 facebook-login-page-secure.ph
 facebook-login-page-seven.vercel.app
+facebook-login-page-trusted-confirm.ph
+facebook-login-page-trusted-login.ph
+facebook-login-page-trusted-reset.ph
 facebook-login-paris-lyon.com.ph
 facebook-login-paris41.com.ph
 facebook-login-problem.ph
 facebook-login-secure-page.ph
 facebook-login-team-validate.ph
+facebook-login-tool.ph
 facebook-login-urgent-reset.ph
 facebook-login-usa-ny.com.ph
 facebook-login-verify.ph
+facebook-login-vn-help.ph
+facebook-login-vn.ph
 facebook-login-webinar-za.ph
 facebook-login10deal.com.ph
 facebook-login123bet.com.ph
@@ -31921,6 +31919,7 @@ facebook-update-team-verify.ph
 facebook-update-verify-now.ph
 facebook-uzerinden-basvuru-formu.duckdns.org
 facebook-uzerinden-basvuru-islemi.webredirect.org
+facebook-verification-login.com.ph
 facebook-verification-system-alert.com.ph
 facebook-verification-system-confirm-verify.ph
 facebook-verification-system-safe.ph
@@ -31939,6 +31938,7 @@ facebooklogin-apparel-org.ph
 facebooklogin-bank-xyz.ph
 facebooklogin-distribution.com.ph
 facebooklogin-fashion.com.ph
+facebooklogin-fastwallet.ph
 facebooklogin-government.ph
 facebooklogin-help-beta.ph
 facebooklogin-industrial-info.ph
@@ -31990,6 +31990,7 @@ facebooklogindatabases-login.ph
 facebooklogindatabases-media.ph
 facebooklogineditorbiz.ph
 facebooklogineditordeal.ph
+facebookloginemail-teamtrace.ph
 facebookloginentrada.com.ph
 facebookloginentrance.com.ph
 facebookloginentranceloginpage.ph
@@ -31998,8 +31999,11 @@ facebookloginepsilon.com.ph
 facebookloginextrapage.com.ph
 facebooklogineye.com.ph
 facebookloginf.com.ph
+facebookloginfactoryfairband.ph
+facebookloginfactoryfaith.com.ph
 facebookloginfactoryfaith.ph
 facebookloginfactoryfaithtests.ph
+facebookloginfactorytests.com.ph
 facebookloginfactorytests.ph
 facebookloginfairbandeyewears.ph
 facebookloginfairbandfactory.org.ph
@@ -32027,11 +32031,18 @@ facebookloginfashion-fantasy.ph
 facebookloginfashion-farmers.ph
 facebookloginfashion-finances.ph
 facebookloginfilms.com.ph
+facebookloginfinance-banking2.ph
+facebookloginfinance-banking3.ph
+facebookloginfinance-banking4.ph
+facebookloginfinance-banking5.ph
+facebookloginfinance-banking6.ph
+facebookloginfinance-banking7.ph
 facebookloginfinance-brokers.ph
 facebookloginfinance-loans.ph
 facebookloginfinance-rich.ph
 facebookloginfinanceforum.com.ph
 facebookloginfinancehelp.com.ph
+facebookloginfinancehelpline.com.ph
 facebookloginfitnesspage.com.ph
 facebookloginflight.com.ph
 facebookloginfloristonline.com.ph
@@ -37673,6 +37684,7 @@ govct.tr
 govcza.homes
 govczk.homes
 goveanrs.org
+govee-turkiye.com
 govegm.my.id
 gover.top
 goverbarrier.top
@@ -39304,7 +39316,6 @@ gx5.a3jb4ob55b1uk2wr.fun
 gxjakc.homes
 gxmbgl.help
 gxrannti-250-000.duckdns.org
-gxrantianindakredim.sbs
 gxrantibbvxx.duckdns.org
 gxrantibxnkasi.duckdns.org
 gxrantikuanxbbva.duckdns.org
@@ -40480,7 +40491,6 @@ hamhamhamhamhamh.online
 hamhamhamhamhmaham435234.com
 hamkorg.kozow.com
 hammamaamamamamamma9876.com
-hammamahamamamamamhamama9894595.com
 hammamamaamammama2341.com
 hammamammsammasinan2349.com
 hammernew.su
@@ -42095,7 +42105,6 @@ heranheryerde-ekstra.com
 heranimsenledunyine.sbs
 heraymutfaktasarrufuilebutcenizigulderen.cfd
 herbalindirim.com
-herbgore.com
 herbosfinx.com
 herdammhs.duckdns.org
 here-you-can-apply-free-verified.vercel.app
@@ -43664,7 +43673,6 @@ hlkblgin.cfd
 hlkbn2.blogspot.com
 hlkdsslkdma.com
 hlkenta.net
-hlkncrfsasi.shop
 hlkrndrhberlri.cfd
 hlksaglkrhber.cfd
 hlksglik.cfd
@@ -44580,7 +44588,6 @@ human-verify-7u.pages.dev
 human-verify.shop
 human-waste.com
 humaneskincare.workers.dev
-humansprinter.com
 humcrm.com
 humiclaungeocel.com
 humimianserver.kesug.com
@@ -47093,7 +47100,6 @@ is0ufy.info
 is1c2kjkdsakjcskj13c213x1.shop
 is96jalw222b.online
 isabiasdibdisasihsafgdksawqgsd.cyou
-isabxzmsvabhdnsdgsn.sbs
 isacsakldcjkcjk123x12321.shop
 isafgwfquxzgfwquf.cfd
 isafgwfquxzgfwquf.cyou
@@ -50244,7 +50250,6 @@ kampanyafirsatlarinn.duckdns.org
 kampanyafirstlair.sbs
 kampanyaflow.xyz
 kampanyagel101.duckdns.org
-kampanyagit.xyz
 kampanyagnu.dnsup.net
 kampanyagunleri.click
 kampanyagunleri.sbs
@@ -51625,7 +51630,6 @@ keeging.com
 keem.site
 keensalmon.com
 keenstarpointes.freemyip.com
-keep-badinigroups.com
 keep.camdvr.org
 keeperfillds.com
 keepislem.22web.org
@@ -61796,7 +61800,6 @@ motunovo.com
 moturai.com
 motvoro.com
 moudtz.cc
-mountinnovate.com
 mounttrader.shop
 mousears.synology.me
 movadda.click
@@ -62508,7 +62511,6 @@ mypasskeysso.com
 mypdfonestart.com
 mypdfsoftware.com
 mypivotloop.co
-myprivatedrive.net
 myprivatevpn202634342343242342.duckdns.org
 mypublicshare.com
 mypushstack.co
@@ -63114,6 +63116,7 @@ netcdnamz.ru
 netcdndev.in
 netcheckr.cyou
 netcorps.ru
+netcraft.gifts
 netcraftio.com
 netdekampanya.my-homeip.net
 netden.my-homeip.de
@@ -65466,7 +65469,6 @@ onayli-srrgu-girisekrani.sbs
 onayli-ticaret-195814.com
 onaylibasvurufirsatigaranti.duckdns.org
 onaylibasvurular-yapicepavantajlialimlar.vercel.app
-onaylibasvurullar-yapicep.vercel.app
 onayligunler.sbs
 onaylihazirbasvurudogrulama.online
 onaylihazirbasvurudogrulama.xyz
@@ -71376,7 +71378,6 @@ pttgovt.makeup
 pttgovtr.cyou
 pttgovtral.cc
 pttgovtrk.top
-pttgovtrk.xyz
 pttgovtsonline.one
 pttgovttr.cfd
 pttgovturey.top
@@ -84254,6 +84255,7 @@ tcbasvuru.cfd
 tcbddk.com
 tcbmtrcumhurbaskanligiuygulama10.com.ph
 tcbmtrcumhurbaskanligiuygulama7.com.ph
+tcbsvr.com
 tcbtk.com
 tcbtk.org
 tcckarracaa.cfd
@@ -85552,7 +85554,6 @@ thelinedesigns.com
 thelintora.store
 thelofosstranicloudz.com
 thelytewave.com
-themastersphere.com
 themeltoxa.site
 themeweaver-servicenow.com
 themilahotel.world
@@ -96805,7 +96806,6 @@ yapianinda.sbs
 yapibasvuru.sbs
 yapicajsdkjjk123x123.sbs
 yapicepcep.xyz
-yapicepin.xyz
 yapiceponay-aktifonlinebasvurularaktif.vercel.app
 yapidabugunfirsati.click
 yapidakampanyasizlerlecon.com
@@ -97847,6 +97847,7 @@ yilbasikampnyasi.bsvrprmsyn4353.online
 yilbasikapinakadarkampanyalar.com.tr
 yilbasikapinakadarkampanyalar.online
 yilbasikapinakadarkampanyalar.xyz
+yilbasikuruyemiscisi.com
 yilbasimutluluklagel.dns.navy
 yilbasinaozelkmpya.9821bsvrkmpnya.online
 yilbasinda-kampanyalar.store
@@ -98351,7 +98352,6 @@ youremplregroup.com
 yourfamilymdclinic.azurewebsites.net
 yourinoleneza.duckdns.org
 yourluckycard.ru
-yourpttgovhelp.help
 yoursfind.com
 youtube-copyright.help
 youtubecard.com
