@@ -7264,7 +7264,6 @@ ai-basvuru.sbs
 ai-baykar.com
 ai-baykar.nl
 ai-brand-safety.com
-ai-culinary.com
 ai-dexbot.com
 ai-dilol.shop
 ai-eilol.shop
@@ -15765,7 +15764,6 @@ black-rock.mom
 black.hologramm.us
 blackcat880.shop
 blackfridayge.top
-blackhaircareinfo.com
 blackice.sol-domain.org
 blackjackonlineplay.com
 blacklivesmattergood4.com
@@ -28299,6 +28297,7 @@ e-onlineislemlerim.rf.gd
 e-onlineislsemler.online
 e-onlinekrdibasvrusu.biz
 e-onlinekrdibasvrusu.work
+e-onlinesbm.org
 e-param-guvende-tr.online
 e-param-guvende.online
 e-patsturkpatent.org
@@ -86125,6 +86124,7 @@ togg.lat
 togg.life
 togg.live
 togg.lol
+togg.netlify.app
 togg.pro
 togg.top
 togg.website
