@@ -12960,7 +12960,6 @@ basvursmr.cyou
 basvursmr.xyz
 basvursmx.com.tr
 basvursmx.xyz
-basvursmz.cyou
 basvursmz.sbs
 basvursnr.com.tr
 basvursnr.cyou
@@ -15159,6 +15158,7 @@ binanca-air-drop.com
 binance--cekilisi.com
 binance--cekilisleri.com
 binance-account-login.vercel.app
+binance-binance.com.ph
 binance-cekilisi.com
 binance-cekilisleri.com
 binance-destek.com
@@ -16339,7 +16339,6 @@ bntrkavrt.vercel.app
 bntrkeygiris.com
 bntrkolaybasvuru-xrp.com
 bntrkolaybasvuru-xrp2.xyz
-bntrkolaybasvuru.com
 bntrkolaygiris.xyz
 bntrkread.vercel.app
 bntrkriptoparaalimsatimplatformuanonimsirketi.info
@@ -20614,7 +20613,6 @@ ceptesoklarile.online
 ceptesoklndirimleri.com
 ceptesokluindirim.com
 ceptesokmarketim.duckdns.org
-ceptesokmarkettr.com
 ceptesokmarklrt.lol
 ceptesokodemeler.com
 ceptesokonline.duckdns.org
@@ -71043,6 +71041,7 @@ pttavm.ilan-detay107.com
 pttavm.ilan-mobilde.com
 pttavm.ilan-sepetimde.com
 pttavm.ilan-sepetlerimiz-buradan.com
+pttavm.ilan-webde.com
 pttavm.ilanda-sepetim-1097.com
 pttavm.ilanda-siparislerim.com
 pttavm.ilanlar.duckdns.org
@@ -86134,6 +86133,7 @@ togg.best
 togg.cam
 togg.casa
 togg.cc
+togg.geostatix.com
 togg.lat
 togg.life
 togg.live
