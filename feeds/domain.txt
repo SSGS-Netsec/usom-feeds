@@ -822,6 +822,7 @@
 101010100101001101001.duckdns.org
 10101010111.viewdns.net
 1010101011101011011.webredirect.org
+101010111010101101.webredirect.org
 101010233123.duckdns.org
 101011110101.myddns.me
 1010140ileheemen.webredirect.org
@@ -2549,7 +2550,6 @@
 21alsdcjkweqwez123.cfd
 21aralikdaakfirsatim.com.tr
 21aralikfirsatak.com.tr
-21bucukdahaziranda.cloud
 21burdaguvenilironline.shop
 21eylulbucuksipariler.cloud
 21eyluldesiparislerin.cloud
@@ -11557,6 +11557,7 @@ avisotokiralik.com
 avisotokoc.com
 avisotokoc.net
 avisotokocfilo.com
+avisotokockiralama.top
 avisotokoconline.com
 avisotokocresmi.com
 avisotokocrezervasyon.com
@@ -18159,7 +18160,6 @@ bumuludeasedere.lol
 bumutlugunlerimizde.com
 bunadegildeneyeverilecek.lol
 bunagelin.com
-bunaltici-havalarda-konforlu-mekan.com
 bunarethiqol.com
 buncaeacsdv.duckdns.org
 buncloset.com
@@ -20172,6 +20172,7 @@ cdntor.ru
 cdnvmtools.theworkpc.com
 cdnwoopress.com
 cdrfdmrkt.cfd
+cdscsbebd.giize.com
 cdsflclkaskdcaskcdas.bond
 cdsflclkaskdcaskcdas.cfd
 cdsflclkaskdcaskcdas.sbs
@@ -24312,7 +24313,6 @@ crfrs-ozlndrmlerhftas.site
 crfrsa.sbs
 crfrsamutluyil.cfd
 crfrsayeniyill.cfd
-crfrsdndnyazgldii.shop
 crfrsdnkutlmlrnizla.com
 crfrsdnyzingzelligi.com
 crfrshipmrk.cfd
@@ -30402,7 +30402,9 @@ enuygunaraba.com.tr
 enuygunarabakirala.com.tr
 enuygunarabakiralama.com
 enuygunarabakiralama.com.tr
+enuygunarabakiralama.xyz
 enuygunarackirala.com.tr
+enuygunarackirala.xyz
 enuygunarackiralamalar.com
 enuygunfilo.com
 enuygunfilom.com
@@ -31088,6 +31090,7 @@ ev-olimgren-ade.myonlineportal.ch
 evaluateiq.com
 evan1948.duckdns.org
 evastatasd.giize.com
+evasyuton.gleeze.com
 evatandas.org
 evatandasbilgi.org
 evatandasceza.com
@@ -33592,7 +33595,6 @@ firsatlariindira.site
 firsatlarikacirmaaktueel.sbs
 firsatlarikacirmadanalicaksinmutluol.sbs
 firsatlarikacirmadanalmalisiniz.online
-firsatlarikacirmadanalmalisiniz.xyz
 firsatlarikacirmasende.com
 firsatlarikapsende.com
 firsatlarikapss.com
@@ -35376,7 +35378,6 @@ garantibbva-kredi-firsati5.cloud
 garantibbva-kredi-firsatlar.duckdns.org
 garantibbva-kredi-online-basvur.duckdns.org
 garantibbva-kredi-online-basvuru.duckdns.org
-garantibbva-kredi-online.duckdns.org
 garantibbva-kredi.abrdns.com
 garantibbva-kredial.flavel.nl
 garantibbva-krediler-online-basvuru.camdvr.org
@@ -40103,7 +40104,6 @@ haftanineniyildizlari.sbs
 haftaninenleriburada.click
 haftaninenleriburada.icu
 haftaninenleriburada.sbs
-haftaninenyenigirisleriburdan.cfd
 haftaninenyenigirisleriburdan.sbs
 haftaninenyenigirisleriburdan.xyz
 haftaninfirsati.net
@@ -41024,6 +41024,8 @@ havale-ilan.com
 havale-ode.com
 havale-odemem.com
 havalem-fast.com
+havalimaniarabakiralama.xyz
+havalimaniarackiralama.xyz
 havalist.net
 havapfaomfasi.com
 havasfilo.com
@@ -41197,7 +41199,6 @@ haziraan-indirimxlerri.ph
 haziralpaket.xyz
 haziran-karacaaktuell.org.tr
 haziran-yapiceponline.vercel.app
-haziranaktuel.org.tr
 haziranaktuelfirsati.duckdns.org
 haziranayi5000stok.cfd
 haziranayifirsatalri.com
@@ -41844,6 +41845,7 @@ hemenprojemiz.sbs
 hemenrentacarfilo.net
 hemenrentacartr.net
 hemenrentfilo.com
+hemenrezervasyonfilo.xyz
 hemens-naosnuc.net
 hemensansburaya.online
 hemensatinalfirsatlarikacirmasizlerle.duckdns.org
@@ -42156,7 +42158,6 @@ herkesicinenuygunubizyapariz.sbs
 herkesinbakipaldigi.sbs
 herkesinbereketiustumuze.cfd
 herkesindirimibulsun.sbs
-herkesinfirsaturunleri.online
 herkesinkendikampanyasi.sbs
 herkesinsepetteurunleri.cfd
 herkesinsevdigiyaninageldi.com
@@ -43464,7 +43465,6 @@ hizlisiparis.site
 hizlisiparis15eyluldend.cloud
 hizlisiparis20bucuktemmuz.cloud
 hizlisiparis22bucuk.cloud
-hizlisiparis22haziran.cloud
 hizlisiparis23unda.cloud
 hizlisiparis29eylulde.cloud
 hizlisiparis7temmuzda.cloud
@@ -44373,7 +44373,6 @@ hptxsd.online
 hpzdurnlerdegnl.cfd
 hqllznrlflst111.duckdns.org
 hqlznrlflst111.duckdns.org
-hqzlranflrsatslar111.duckdns.org
 hqzlranflsrat111.duckdns.org
 hqznlrnflsrtatkaczm111.duckdns.org
 hqzzlrannflrsat111.duckdns.org
@@ -48589,7 +48588,6 @@ istykr.xyz
 isu-pass.my-homeip.com
 isube-firsatim.site
 isube-garant-online.ru.com
-isube-garant-online.sa.com
 isube-garant-online.za.com
 isube-garant.ru.com
 isube-garant.sa.com
@@ -50451,7 +50449,6 @@ kampanyfalanssasa.com
 kampanyieklehaydigirisi.top
 kampanyoo.click
 kampanyoozel.click
-kampanysepetinizde.click
 kampanyum.click
 kampanyya-saati.duckdns.org
 kampanyyafirsatllarikvueyts.sbs
@@ -50480,6 +50477,7 @@ kampexa.xyz
 kampira.xyz
 kampix.click
 kampixo.xyz
+kampkaravanoutdoor.live
 kamplia.xyz
 kampma-sorgnu.cfd
 kampmyaprmsynnbasvuru.info
@@ -51432,7 +51430,6 @@ kayalaronlinehizmtler.duckdns.org
 kayapromosyonsonu.duckdns.org
 kaybol.cfd
 kayboldusman.cfd
-kaybolmadanalin.com.tr
 kaybool.cfd
 kaydedim-edinim-web.guru
 kaydetweb-tr-in-gr.my-homeip.com
@@ -52772,6 +52769,7 @@ kilomtresorgulabilgi.web.app
 kilomtresorgularm.duckdns.org
 kilomtresorgulma.web.app
 kilomtresorgulmahizli.web.app
+kilomtresorguzmani.web.app
 kilomtresorrgu.web.app
 kilomtreustasi.cfd
 kilomtrezoryarisirlar.cfd
@@ -53291,7 +53289,6 @@ kmdurumkontrol.web.app
 kmdurumkontrolu.firebaseapp.com
 kmdurumkontrolu.web.app
 kmdurumogrenme.web.app
-kmdurumsmdi.sa.com
 kmdurumsorgu.web.app
 kmdurumu.sa.com
 kmdurumu.web.app
@@ -58762,6 +58759,7 @@ marketindirimkacmaz.duckdns.org
 marketindirimkataloglari.cfd
 marketindirimlerfirsatisbs.com
 marketindirimlerisizinle.duckdns.org
+marketinfirsatlari.click
 marketinga101de.duckdns.org
 marketingaktuelsip.vip
 marketingalisveris.sbs
@@ -61001,7 +60999,6 @@ mny-gr-vb-t.my-homeip.net
 mnysnsondanismanlik.blogspot.com
 mnyt-gr-vbt.my-homeip.net
 mnzswbob.info
-mnzxvigdsfdhfadsh.lat
 mnzxvigdsfdhfadsh.xyz
 mo2dll.win123888.com
 moab-id8281.world
@@ -62484,6 +62481,7 @@ myfilepass.com
 myflx-sub.com
 myformview24.click
 mygarantibva.com
+mygiftofficial.vercel.app
 myglobaldocument.com
 mygov-sso.com
 mygreatmarket.com
@@ -63039,6 +63037,7 @@ neravcavece.gleeze.com
 neravella.com
 neraviona.xyz
 nerbacfvd.giize.com
+nerbasdve.giize.com
 nerdebudommarka34.info
 nerdeydin.sbs
 nerdeyusufordabur.blogspot.com
@@ -71160,7 +71159,6 @@ pttavm.trilanlar.org
 pttavm.urun-get-odeme.com
 pttavm.urun-sepetim1.com
 pttavm.urun-sepetim3.com
-pttavm.uygunfirsat.com.tr
 pttavm.ve-islemleri.com
 pttavm.vitringuvence.com.tr
 pttavm.web-baglantilariniz.com
@@ -82764,7 +82762,6 @@ svalbardhotelveritication.com
 svans-loyp-gren.myonlineportal.ch
 svc-int-api-identity-token-issuer-v2-mn.in.net
 svclsc.com
-svdgngnlerdndrlm.shop
 svdkbrdanskllerden.duckdns.org
 svdkburdasznrdsnz.icu
 svdkbzbrdyksnzslers.shop
@@ -83991,6 +83988,7 @@ tarmkoopmarksdvc.blogsite.org
 tarmkoopmarksghc.blogdns.com
 tarmkoopmarksghonlne.blogdns.com
 tarmkoopmarksgitruykekre.blogdns.org
+tarmkoopmarksgitruykneh.blogdns.com
 tarmkoopmarksgv.blogdns.org
 tarmkoopmarksgvitley.blogdns.org
 tarmkoopmarksgvitruy.blogdns.org
@@ -84044,6 +84042,7 @@ tarmkopmeratflndmrleri.does-it.net
 tarmkopmsrkdf.is-a-llama.com
 tarmkopmsrrkdflleyey.endofinternet.org
 tarmkopmsrrkdflleykay.endofinternet.org
+tarmkopmsrrkdflleykuy.gotdns.org
 tarmkopmsrrkdflruyley.dontexist.org
 tarmkoppmarkonls.blogdns.com
 tarmkoppmarkonlsite.blogdns.com
@@ -85314,6 +85313,7 @@ terea.serveexchange.com
 terencuasd.com
 terepoligierese.sbs
 tereyopli-gereyupi.lol
+tergesns.giize.com
 teriar.cyou
 terixa.online
 terksnacan23sacan.cfd
@@ -88221,7 +88221,6 @@ trblnance1.xyz
 trblnancemag.cyou
 trblnnce.click
 trblnnce.com
-trbn-2959354953125643562311.com
 trbn-2959354953125643562311.site
 trbn-redirect.com
 trbnance-tr.com.tr
@@ -91044,7 +91043,6 @@ urunlerdekampanyalar.duckdns.org
 urunlerhaftalikcrfrsde.cfd
 urunlerhaftalikcrfrsde.online
 urunleri.com.tr
-urunlerimizsizlerlesepetlerde.com.tr
 urunlerin-online-satisi.com
 urunleryildizlari.duckdns.org
 urunleryildizpazartesi.duckdns.org
@@ -91319,6 +91317,7 @@ uygunarabakirala.com.tr
 uygunarabakirala.net
 uygunarabakiralama.com.tr
 uygunarackirala.com.tr
+uygunarackirala.xyz
 uygunarackiralama.org
 uyguncep.online
 uyguncicek.info
@@ -97684,6 +97683,7 @@ yeniyil-noktan.name.tr
 yeniyil-noktan.tv.tr
 yeniyil-noktan.web.tr
 yeniyil-pasaj.com
+yeniyil-teb.my-homeip.de
 yeniyil-turkcell-iletisim.com
 yeniyil.my-homeip.com
 yeniyil2026.my-homeip.com
