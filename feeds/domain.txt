@@ -82127,7 +82127,6 @@ storex-tr.online
 storifyra.org
 storixion.com
 storixion.sbs
-storm-wave.online
 stormi1ng.com.tr
 stormpipa.pro
 stormpipo.pro
@@ -91326,6 +91325,7 @@ uygunalisveirlseadresi.xyz
 uygunalisverlerler.rest
 uygunarabakirala.com.tr
 uygunarabakirala.net
+uygunarabakirala.xyz
 uygunarabakiralama.com.tr
 uygunaracfilo.com.tr
 uygunarackirala.com.tr
